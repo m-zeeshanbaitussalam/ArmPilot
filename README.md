@@ -6,6 +6,8 @@ An upgraded, bug-fixed, and rebranded version of `Coderguy180/robotic-arm` — n
 
 Maintained by **[m-zeeshanbaitussalam](https://github.com/m-zeeshanbaitussalam)**.
 
+![ArmPilot 6-DOF Robotic Arm](arm_photo.jpeg)
+
 ---
 
 ## What Was Fixed & Added
